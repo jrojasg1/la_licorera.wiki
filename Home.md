@@ -1,1 +1,1 @@
-Proyecto La Licorera el quipo de  por Pablo Micolta y Julian Rojas
+Proyecto La Licorera  por Pablo Micolta y Julian Rojas
