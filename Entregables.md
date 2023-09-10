@@ -5,4 +5,4 @@ La Licorera es una tienda de diversos licores en el cual los clientes podrán ve
 # 3.	Diagrama de clases
 ![image](https://github.com/jrojasg1/la_licorera/assets/81716232/9d0b5893-12be-47b9-a96f-8b8e80a633c9)
 # 4.	Diagrama de arquitectura
-<Desarrolle un diagrama de la arquitectura MVC del proyecto, enfóquese en la relación entre los clientes y el servidor, y especifique claramente las capas MVC en el diagrama.>
+![image](https://github.com/jrojasg1/la_licorera/assets/81716232/f0661fbe-83fe-496b-84ff-d5064bdf0184)
