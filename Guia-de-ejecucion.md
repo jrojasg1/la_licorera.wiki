@@ -9,4 +9,5 @@ Para ejecutar el programa ir a la consola del repositorio y correr el comando _p
 
 # Anotaciones
 1 El panel de administrador solo estará disponible si accedes a este como un usuario administrador
+
 2 actualmente no hay forma de cambiar desde la aplicación el tipo de usuario, esto se debe hacer directamente en la BD
