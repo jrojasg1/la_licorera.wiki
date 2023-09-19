@@ -8,6 +8,6 @@ Para crear la base de datos tenemos que ejecutar XAMPP e iniciar el servicio de 
 Para ejecutar el programa ir a la consola del repositorio y correr el comando _php artisan serve_  este al terminar de ejecutarse te dará una dirección IP, ponla en tu navegador y ahí encontraras la vista de usuario inicial , para la vista de usuario administrador entrar a esa misma dirección pero añadiendole /admin
 
 # Anotaciones
-1 El panel de administrador solo estará disponible si accedes a este como un usuario administrador
+1.  El panel de administrador solo estará disponible si accedes a este como un usuario administrador
 
-2 actualmente no hay forma de cambiar desde la aplicación el tipo de usuario, esto se debe hacer directamente en la BD
+2.  actualmente no hay forma de cambiar desde la aplicación el tipo de usuario, esto se debe hacer directamente en la BD
