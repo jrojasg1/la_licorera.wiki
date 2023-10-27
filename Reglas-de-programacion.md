@@ -2,11 +2,10 @@
 * El nombre de las clases deben describir el motivo de la misma.
 * El nombre de las variables deben describir el motivo de la misma.
 * Las variables deben de estar declaradas en camel case.
-* En caso de utilizar constantes declararlos en upper Case (mayúsculas).
+* En caso de utilizar constantes declararlos en UPPERCASE.
 
 # Reglas para routes
-* Toda ruta debe de tener asociado un controlador y su método.
-* Toda ruta debe retornar una vista.
+* Toda ruta debe de tener asociado un método de un controlador.
 * No incluir funciones.
 
 # Reglas para controller
