@@ -10,4 +10,4 @@ La Licorera es una tienda de diversos licores en el cual los clientes podrán ve
 # 4.	Diagrama de arquitectura
 
 
-![image](https://github.com/jrojasg1/la_licorera/assets/81716232/f0661fbe-83fe-496b-84ff-d5064bdf0184)
+![diag de componentes](https://github.com/jrojasg1/la_licorera/assets/81716232/16d5eb54-a1f9-4368-b55e-7ef1a5d1e97c)
